@@ -1,0 +1,41 @@
+footer {
+  width: 97%;
+  margin: 0 auto;
+}
+
+.footer-holder {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  align-items: center;
+  text-transform: uppercase;
+  color: #0c0c0c;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.footer-credit {
+  grid-column: 1 / 4;
+  text-decoration: none;
+  color: #0c0c0c;
+  justify-self: start;
+}
+
+.socials-holder {
+  grid-column: 7 / 9;
+  display: grid;
+  grid-template-columns: auto 1fr; /* Instagram na istoj osi kao Cape Town, LinkedIn desno */
+  column-gap: 12px;
+  align-items: center;
+  justify-self: start;
+}
+
+.social {
+  text-decoration: none;
+  color: #808080;
+}
+
+.copy {
+  grid-column: 9 / 13;
+  justify-self: end;
+  letter-spacing: -0.22px;
+}

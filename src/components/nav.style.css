@@ -1,0 +1,59 @@
+header {
+  width: 97%;
+  margin: 0 auto;
+  padding-top: 16px;
+}
+
+.header-holder {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  align-items: center;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: -0.96px;
+  font-size: 14px;
+}
+
+.logo-link {
+  grid-column: 1 / 4;
+  text-decoration: none;
+  justify-self: start;
+}
+
+.logo {
+  text-decoration: none;
+  color: #0c0c0c;
+}
+
+.center {
+  grid-column: 7 / 9;
+  display: grid;
+  grid-template-columns: auto 1fr; /* Sat lijevo, grad počinje tačno na istoj osi */
+  column-gap: 12px;
+  align-items: center;
+  justify-self: start;
+}
+
+.cape-town-time {
+  font-variant-numeric: tabular-nums;
+  letter-spacing: normal;
+  color: #808080;
+}
+
+.city-label {
+  color: #808080;
+  justify-self: start;
+}
+
+.nav-header {
+  grid-column: 9 / 13;
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.nav-header a {
+  text-decoration: none;
+  color: inherit;
+}
