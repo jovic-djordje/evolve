@@ -1,6 +1,7 @@
 footer {
   width: 97%;
   margin: 0 auto;
+  padding-bottom: 12px;
 }
 
 .footer-holder {
@@ -10,7 +11,7 @@ footer {
   text-transform: uppercase;
   color: #0c0c0c;
   font-weight: bold;
-  font-size: 14px;
+  font-size: 15px;
 }
 
 .footer-credit {
