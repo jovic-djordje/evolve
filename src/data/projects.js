@@ -71,3 +71,37 @@ export const indexProjects = [
     src: "/images/index-16.webp",
   },
 ];
+
+export const aboutImages = [
+  {
+    id: 1,
+    alt: "Black-and-white portrait of a man with neck tattoos wearing a baseball cap, glasses, and a glossy bomber jacket with arms crossed",
+    src: "/images/team-01.webp",
+    name: "Ryan Hing",
+    title: "Founder & ECD",
+  },
+
+  {
+    id: 2,
+    alt: "Black-and-white portrait of a woman with curly hair wearing a striped t-shirt and a thin necklace",
+    src: "/images/team-02.webp",
+    name: "Nurdah Bonnesse",
+    title: "Producer",
+  },
+
+  {
+    id: 3,
+    alt: "Black-and-white portrait of a man in a dark zip-up jacket standing with his arms crossed",
+    src: "/images/team-03.webp",
+    name: "Sean McKibbin ",
+    title: "Creative & Strategy Director",
+  },
+
+  {
+    id: 4,
+    alt: "Black-and-white portrait of a man wearing a ribbed crewneck sweater with glasses hanging from the collar",
+    src: "/images/team-04.webp",
+    name: "Caleb Abrahams",
+    title: "Junior Creative Director",
+  },
+];
