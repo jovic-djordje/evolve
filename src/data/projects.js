@@ -105,3 +105,65 @@ export const aboutImages = [
     title: "Junior Creative Director",
   },
 ];
+
+export const studioImages = [
+  {
+    id: 1,
+    alt: "Sunlit studio workspace with a wooden desk, white and navy office chairs, a potted snake plant, and a textured blue wall",
+    src: "/images/studio-01.webp",
+  },
+
+  {
+    id: 2,
+    alt: "Wide view of the open-plan studio with white wooden floors, exposed timber roof beams, a clothing rack, and an orange backdrop",
+    src: "/images/studio-02.webp",
+  },
+
+  {
+    id: 3,
+    alt: "Behind-the-scenes photoshoot in the studio with crew members, lighting equipment, a laptop station, and a yellow sofa set",
+    src: "/images/studio-03.webp",
+  },
+
+  {
+    id: 4,
+    alt: "Studio lounge area featuring a yellow sofa, terracotta armchair, patterned ottoman, vintage wooden chair, and a clothing rack",
+    src: "/images/studio-04.webp",
+  },
+
+  {
+    id: 5,
+    alt: "Fashion shoot in progress inside the white studio with a model, production crew, overhead boom light, and strobe modifiers",
+    src: "/images/studio-05.webp",
+  },
+
+  {
+    id: 6,
+    alt: "Two rolling metal garment racks against a white studio wall, one filled with assorted wardrobe pieces and the other empty",
+    src: "/images/studio-06.webp",
+  },
+
+  {
+    id: 7,
+    alt: "Exterior street view of the studio building featuring a painted mural wall, planters, wrought-iron balcony, and a roll-up door",
+    src: "/images/studio-07.webp",
+  },
+
+  {
+    id: 8,
+    alt: "Studio crew setting up a photoshoot in front of a seamless yellow paper backdrop with a large octabox strobe light",
+    src: "/images/studio-08.webp",
+  },
+
+  {
+    id: 9,
+    alt: "Open-plan studio interior showing a brick wall, French doors, yellow sofa seating area, wooden desk, and exposed ceiling beams",
+    src: "/images/studio-09.webp",
+  },
+
+  {
+    id: 10,
+    alt: "Photographer capturing a subject in patterned attire standing beside a yellow sofa and a suspended palm frond prop in the studio",
+    src: "/images/studio-10.webp",
+  },
+];

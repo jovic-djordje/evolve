@@ -10,6 +10,26 @@
   box-sizing: border-box;
 }
 
+html,
+body,
+#root {
+  height: 100%;
+}
+
+.app-layout {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-main {
+  flex: 1;
+}
+
+footer {
+  margin-top: auto;
+}
+
 body::before {
   content: "";
   position: fixed;
