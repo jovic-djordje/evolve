@@ -1,0 +1,141 @@
+/* STUDIO PAGE */
+
+.studio-page {
+  margin-top: 198px;
+}
+
+.about-studio-text-holder {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  width: 100%;
+}
+
+.about-studio-text {
+  grid-column: 1 / 6;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.studio-info {
+  font-weight: 500;
+  letter-spacing: -0.39px;
+  line-height: 16px;
+  font-size: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 12px;
+  max-width: 550px;
+  width: 100%;
+}
+
+.studio-address,
+.studio-mail,
+.studio-insta {
+  font-weight: 500;
+  font-size: 15px;
+  letter-spacing: -0.39px;
+  text-decoration: none;
+  color: #0c0c0c;
+  transition: color 0.2s ease;
+}
+
+.studio-address:hover,
+.studio-mail:hover,
+.studio-insta:hover {
+  color: #808080;
+}
+
+.studio-offer {
+  grid-column: 7 / 9;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.studio-offer span {
+  font-weight: bold;
+  font-size: 15px;
+  color: #808080;
+  letter-spacing: -0.39px;
+  line-height: 16px;
+}
+
+.studio-offer ul {
+  list-style: none;
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: -0.39px;
+}
+
+.studio-production {
+  grid-column: 10 / 12;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.studio-production span {
+  font-weight: bold;
+  font-size: 15px;
+  color: #808080;
+  letter-spacing: -0.39px;
+  line-height: 16px;
+}
+
+.studio-production ul {
+  list-style: none;
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: -0.39px;
+}
+
+.studio-marquee {
+  width: 100%;
+  overflow: hidden;
+  margin-top: 20px;
+  margin-bottom: 100px;
+}
+
+.studio-img-holder {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 16px;
+  width: max-content;
+  animation: studio-marquee-scroll 60s linear infinite;
+  will-change: transform;
+}
+
+.studio-img {
+  filter: brightness(0.65);
+}
+
+.studio-marquee:hover .studio-img-holder {
+  animation-play-state: paused;
+}
+
+@keyframes studio-marquee-scroll {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .studio-img-holder {
+    animation: none;
+  }
+}
