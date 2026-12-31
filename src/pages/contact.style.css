@@ -1,0 +1,81 @@
+/* CONTACT */
+
+.contact {
+  width: 97%;
+  margin: 0 auto;
+  padding-top: 198px; /* usklađeno sa About/Studio ako želiš isti početak */
+}
+
+.contact-title {
+  margin-bottom: 12px;
+}
+
+/* Glavni grid: lijeva polovina tekst, desna polovina kontakt */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: start;
+}
+
+.contact-text {
+  max-width: 678px;
+  width: 100%;
+  margin: 0;
+}
+
+/* Desna strana: 2 podkolone (labele + vrijednosti/slika) */
+.contact-details {
+  display: grid;
+  grid-template-columns: 1fr auto; /* ili npr. 1fr 1fr za ravnomjerniji razmak */
+  row-gap: 20px;
+  align-items: start;
+  padding-top: 8px;
+}
+
+.contact-label {
+  color: #808080;
+  text-transform: uppercase;
+  font-size: 15px;
+  font-weight: bold;
+  letter-spacing: -0.39px;
+  line-height: 16px;
+}
+
+.phone-link {
+  color: #0c0c0c;
+  letter-spacing: -0.39px;
+  line-height: 16px;
+  font-size: 15px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.phone-link:hover {
+  color: #808080;
+}
+
+/* Adresa: labela gore, adresa na dnu u visini donjeg ruba slike */
+.address-block {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-self: stretch; /* razvlači se na punu visinu slike pored nje */
+}
+
+.address-list {
+  list-style: none;
+  line-height: 20px;
+  text-decoration: none;
+  color: #0c0c0c;
+  font-weight: 500;
+  font-size: 15px;
+}
+
+.contact-img {
+  display: block;
+  width: 280px;
+  height: auto;
+  object-fit: cover;
+  filter: brightness(0.75);
+}

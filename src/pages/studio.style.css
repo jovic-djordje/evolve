@@ -103,7 +103,6 @@
 .studio-marquee {
   width: 100%;
   overflow: hidden;
-  margin-top: 20px;
   margin-bottom: 100px;
 }
 
@@ -113,12 +112,12 @@
   align-items: flex-start;
   gap: 16px;
   width: max-content;
-  animation: studio-marquee-scroll 60s linear infinite;
+  animation: studio-marquee-scroll 40s linear infinite;
   will-change: transform;
 }
 
 .studio-img {
-  filter: brightness(0.65);
+  filter: brightness(0.75);
 }
 
 .studio-marquee:hover .studio-img-holder {
